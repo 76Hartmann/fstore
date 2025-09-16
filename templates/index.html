@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dispositivos</title>
+  </head>
+
+  <body>
+    <h1>Listado de existentes</h1>
+    <table>
+      <tr><th>Descripción</th><th>Valor</th></tr>
+      {% for dato in datos %}
+      <tr><td>{{ dato.descripcion }}</td><td>{{ dato.valor }}</td></tr>
+      {% endfor %}
+    </table>
+    <a href="/insert">Crear</a> | <a href="/update">Modificar</a> | <a href="/delete">Borrar</a>
+  </body>
+</html>

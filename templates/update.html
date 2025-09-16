@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modificar</title>
+</head>
+<body>
+    <h1>Haga los cambios necesarios</h1>
+    <form action="" method="post">
+        Seleccione el Dispositivo: <select name="idoc" id=""> <!-- Aquí lo cambié para que sea idoc en vez de id -->
+            {% for dato in datos %}
+            <option value="{{ dato.id }}">{{ dato.descripcion }}</option>
+            {% endfor %}
+        </select><br>
+        Valor: <input type="text" name="valor"><br>
+        <input type="submit" value="Modificar">
+    </form>
+</body>
+</html>
